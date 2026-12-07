@@ -48,7 +48,11 @@ Every result above carries its boundary with it. Simulator fidelity is not fab a
 <!-- RECENT_WORK:START -->
 **[Harshsaand.Github.Io](https://github.com/HarshSaand/HarshSaand.github.io)**<br>
 Harsh Saand’s personal website featuring AI engineering experience, education, projects and results.<br>
-<sub>HTML / Nov 2026</sub>
+<sub>HTML / Dec 2026</sub>
+
+**[Workzone Evidence](https://github.com/HarshSaand/workzone-evidence)**<br>
+Compact road work object detection with explicit validation limits and browser local inference.<br>
+<sub>Python / Dec 2026</sub>
 
 **[Safecross](https://github.com/HarshSaand/safecross)**<br>
 Uncertainty aware pedestrian and cyclist risk prediction with an interpretable closed loop simulation demo.<br>
@@ -65,10 +69,6 @@ Real semiconductor SEM segmentation with editable masks, inspection exports and 
 **[Motionreview](https://github.com/HarshSaand/motionreview)**<br>
 Upload BVH or pose JSON, compare short horizon forecasts and export inspectable motion results.<br>
 <sub>Python / Nov 2026</sub>
-
-**[Equipmentlab](https://github.com/HarshSaand/equipmentlab)**<br>
-Local production CSV review workbench with chronological evaluation, batch ranking, human review exports and equipment control tests.<br>
-<sub>HTML / Oct 2026</sub>
 <!-- RECENT_WORK:END -->
 
 </details>
