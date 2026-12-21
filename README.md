@@ -50,6 +50,10 @@ Every result above carries its boundary with it. Simulator fidelity is not fab a
 Harsh Saand’s personal website featuring AI engineering experience, education, projects and results.<br>
 <sub>HTML / Dec 2026</sub>
 
+**[Wafer Process Signature Triage](https://github.com/HarshSaand/wafer-process-signature-triage)**<br>
+Interpretable wafer map classification with spatial signatures, calibrated confidence and similar case retrieval.<br>
+<sub>Python / anomaly triage / computer vision / Dec 2026</sub>
+
 **[Workzone Evidence](https://github.com/HarshSaand/workzone-evidence)**<br>
 Compact road work object detection with explicit validation limits and browser local inference.<br>
 <sub>Python / Dec 2026</sub>
@@ -64,10 +68,6 @@ Spatial wafer profile prediction with temporal process fusion and wafer level va
 
 **[Sem Review](https://github.com/HarshSaand/sem-review)**<br>
 Real semiconductor SEM segmentation with editable masks, inspection exports and held out evaluation.<br>
-<sub>Python / Nov 2026</sub>
-
-**[Motionreview](https://github.com/HarshSaand/motionreview)**<br>
-Upload BVH or pose JSON, compare short horizon forecasts and export inspectable motion results.<br>
 <sub>Python / Nov 2026</sub>
 <!-- RECENT_WORK:END -->
 
