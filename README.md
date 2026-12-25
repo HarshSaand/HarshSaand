@@ -22,25 +22,25 @@ Process physics becomes a fast design tool. A wafer image becomes an inspectable
 
 ## Start with a project
 
-You do not need to open every repository. Pick the engineering question closest to yours:
-
 | If you are interested in… | Start here | What you will find |
 |---|---|---|
-| Computational lithography and imaging | **[LithoTwin](https://github.com/HarshSaand/lithotwin-computational-lithography)** | Conditional resist contour prediction, grouped evaluation, process shift testing, and an inspectable scalar Fourier optics baseline |
-| Semiconductor process modelling | **[ProcessTwin](https://github.com/HarshSaand/processtwin-semiconductor-ai)** | Oxidation and diffusion surrogates, simulated DOE, OOD checks, and simulator verified inverse recipe search |
-| Wafer map computer vision | **[Wafer Process Signature Triage](https://github.com/HarshSaand/wafer-process-signature-triage)** | Cartesian and polar analysis, calibrated rankings, uncertainty routing, and similar case retrieval |
-| Evidence led technical diagnosis | **[Silicon Debug Copilot](https://github.com/HarshSaand/silicon-debug-copilot)** | Bounded log parsing, deterministic signatures, BM25 evidence, stable citations, and abstention |
+| AI agents that handle payments | **[Within limits, still wrong](https://github.com/HarshSaand/within-limits)** | On 480 synthetic trap cases, a spending limit let 244 bad payments through from a 14B model; adding a match against company records cut that to 59 |
+| Semiconductor inspection | **[SEM Review](https://github.com/HarshSaand/sem-review)** | Defect segmentation with editable masks: 0.941 mean Dice on 919 held-out public SEM images, mostly from one defect class |
+| Computational lithography | **[LithoTwin](https://github.com/HarshSaand/lithotwin-computational-lithography)** | 0.902 IoU on 252 simulated clips, with much weaker results outside the training range |
+| Semiconductor process modelling | **[ProcessTwin](https://github.com/HarshSaand/processtwin-semiconductor-ai)** | Simulator-backed oxidation and diffusion surrogates with out-of-range checks and inverse recipe search |
+| Road-scene detection | **[Workzone Evidence](https://github.com/HarshSaand/workzone-evidence)** | A small work-zone object detector with a split audit and its failure cases kept visible |
 
-Every result above carries its boundary with it. Simulator fidelity is not fab accuracy. Pattern triage is not causal diagnosis. Synthetic regression tests are not evidence of real hardware generalization.
+Simulator results are not fab accuracy, and synthetic cases are not evidence from live payments.
 
 ## Explore by field
 
 | Field | What I build | Where to browse |
 |---|---|---|
-| **Semiconductor intelligence** | Computational lithography, process surrogates, wafer map understanding, engineering diagnostics | [Semiconductor projects](https://harshsaand.github.io/#semiconductor-intelligence) |
-| **Speech and NLP** | Local transcription, translation, diarization, retrieval, and streaming risk signals | [Speech and language projects](https://harshsaand.github.io/#projects) |
-| **Computer vision and multimodal AI** | Spatial inspection, media integrity evidence, 3D reconstruction, and controlled visual generation | [Vision projects](https://harshsaand.github.io/#projects) |
-| **Evaluation and model assurance** | Grouped splits, calibration, abstention, provenance, and reproducible stress testing | [Evaluation projects](https://harshsaand.github.io/#projects) |
+| **Semiconductor intelligence** | Computational lithography, process surrogates, wafer map understanding, engineering diagnostics | [Semiconductor projects](https://harshsaand.github.io/#work) |
+| **Speech and NLP** | Local transcription, translation, diarization, retrieval, and streaming risk signals | [Speech and language projects](https://harshsaand.github.io/#work) |
+| **Computer vision and multimodal AI** | Spatial inspection, media integrity evidence, 3D reconstruction, and controlled visual generation | [Vision projects](https://harshsaand.github.io/#work) |
+| **Finance and payments** | Agent payment controls, signal research, portfolio risk and trade-flow forecasting | [Within limits](https://github.com/HarshSaand/within-limits) · [FactorForge](https://github.com/HarshSaand/factorforge) · [FlowRisk](https://github.com/HarshSaand/flowrisk) |
+| **Evaluation and model assurance** | Grouped splits, calibration, abstention, provenance, and reproducible stress testing | [Evaluation projects](https://harshsaand.github.io/#work) |
 
 <details>
 <summary><b>Recent repository activity</b></summary>
@@ -121,7 +121,7 @@ Engineering        Python, Java, REST APIs, Docker, Kubernetes, GPU computing
 
 ## Let’s compare notes
 
-I am looking primarily for **full time positions starting January 2027** in applied AI/ML, research engineering, computer vision, semiconductor intelligence, and applications and data engineering. I am also happy to discuss research collaborations or a particularly relevant internship that concludes before full time availability.
+I am looking primarily for **full time positions starting February 2027** in applied AI/ML, research engineering, computer vision, semiconductor intelligence, and applications and data engineering. I am also happy to discuss research collaborations or a particularly relevant internship that concludes before full time availability.
 
 If our questions overlap, [email me](mailto:harshsaand@yahoo.com), [connect on LinkedIn](https://www.linkedin.com/in/harsh-saand-961228230), or [start a technical conversation](https://github.com/HarshSaand/HarshSaand/issues/new?title=Technical%20conversation%3A%20&body=Hi%20Harsh%2C%0A%0AI%20was%20looking%20at%20...).
 
